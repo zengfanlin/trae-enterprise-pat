@@ -1,0 +1,8 @@
+{
+  "name": "magpie-plugin-trae-enterprise-pat",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Trae Enterprise PAT provider for magpie (direct llm_raw_chat protocol, no local adapter process)",
+  "type": "module",
+  "main": "./index.mjs"
+}
